@@ -36,7 +36,7 @@ Le score de proximité attribue jusqu'à 70 points aux compétences, 20 au méti
 
 ## Sources
 
-Le registre est dans `docs/job/job_radar/companies.json`. Les connecteurs Workday, Workable, RSS, SmartRecruiters et Greenhouse sont utilisés par les employeurs configurés. Le connecteur Ashby reste disponible pour d'autres registres. Adaptyv est exclu de Job Radar.
+Le registre est dans `docs/job/job_radar/companies.json`. Les connecteurs Workday, Workable, RSS, SmartRecruiters et Greenhouse sont utilisés par les employeurs configurés. Le connecteur Ashby reste disponible pour d'autres registres. 
 
 Les portails marqués manuels restent accessibles dans **Sites carrière**, notamment Merck, UCB, Automata, Opentrons et Benchling. Les autres sites officiels restent également consultables directement, même lorsqu'ils disposent d'un connecteur automatique.
 
